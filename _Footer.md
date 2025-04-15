@@ -1,6 +1,4 @@
 ---
-
-# Footer
 ### 📝 Bản quyền
 - © 2025 **YouTube View Tracker**. All Rights Reserved.
 
