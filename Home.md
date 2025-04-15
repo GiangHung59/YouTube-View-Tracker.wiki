@@ -53,6 +53,8 @@ Nếu bạn muốn nhập toàn bộ lịch sử YouTube, bao gồm các ngày m
 - **Bảo mật**: Tệp JSON này chứa thông tin nhạy cảm về lịch sử xem của bạn. Đảm bảo rằng bạn không chia sẻ tệp này với người khác để bảo vệ quyền riêng tư của bạn.
 - **Dữ Liệu**: Quá trình nhập dữ liệu này sẽ chỉ bao gồm các video mà tiện ích đã ghi nhận. Nếu bạn muốn nhập dữ liệu của tất cả các video đã xem, bạn cần phải đặt lại cài đặt trong tiện ích.
 
+## Tải xuống
+**[**_YouTube View Tracker_**](https://github.com/GiangHung59/YouTube-View-Tracker/archive/refs/heads/main.zip)** phiên bản 1.4
 ## Tham Khảo
 
 - [Google Takeout](https://takeout.google.com)
